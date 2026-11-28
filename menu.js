@@ -237,4 +237,25 @@
     };
     setTimeout(function () { changer(); setInterval(changer, 2000); }, 2500);
   }
+
+  // Code vendeur : un client arrivé par le lien d'un commercial (?v=CODE) garde ce code 30 jours ;
+  // il est ajouté à la fin de chaque commande WhatsApp envoyée à Riheza, pour savoir qui a fait la vente.
+  (function () {
+    var CLE = 'riheza-vendeur', DUREE = 30 * 864e5, NUMERO = 'https://wa.me/22892680477';
+    var code = '';
+    try { code = (new URLSearchParams(location.search).get('v') || '').trim().toUpperCase(); } catch (e) {}
+    if (/^[A-Z0-9-]{2,20}$/.test(code)) { try { localStorage.setItem(CLE, JSON.stringify({ c: code, t: Date.now() })); } catch (e) {} }
+    var lire = function () {
+      try { var v = JSON.parse(localStorage.getItem(CLE) || 'null'); return v && /^[A-Z0-9-]{2,20}$/.test(v.c) && Date.now() - v.t < DUREE ? v.c : ''; } catch (e) { return ''; }
+    };
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a[href^="' + NUMERO + '"]') : null;
+      var c = a && lire();
+      if (!c) return;
+      try {
+        var u = new URL(a.href), t = u.searchParams.get('text') || '';
+        if (t.indexOf('Code vendeur') < 0) { u.searchParams.set('text', t + '\n\nCode vendeur : ' + c); a.href = u.toString(); }
+      } catch (err) {}
+    }, true);
+  })();
 })();
