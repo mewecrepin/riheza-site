@@ -45,7 +45,7 @@
                   ],
     "rewrites":  [
                      {
-                         "source":  "/:page(electromenager|electronique|informatique|sacs|sport|jouets|divers|ozuko|neon|nexgen|roch|hisense|sharp|anlabeier|yaki|akai|haomax|perkins|baobab|samsung|zealot|cudy|tp-link|renz|elcon|tcl|idealpro|djack|jiepak|panmic|globalstar|cy|bose|onikuma|plokama|cat|sony|jbl|comfast|nc-link|baseus|xiaomi|borofone|ango-power|ldnio|zonify|discover|umiio|baellerry|humerpaul|winning-star|refrigerateurs|congelateurs|climatiseurs|machines-a-laver|cuisinieres|micro-ondes|ventilateurs|televiseurs|telephones|chargeurs|woofers|barres-de-son|casques|micros|supports-tv|rallonges|groupes-electrogenes|regulateurs|wifi|souris-claviers|sacs-a-dos|portefeuilles|pese-bagages|halteres|balances|rangement|tablettes)",
+                         "source":  "/:page(electromenager|electronique|informatique|sacs|sport|jouets|divers|ozuko|neon|nexgen|roch|hisense|sharp|anlabeier|yaki|akai|haomax|perkins|baobab|samsung|zealot|cudy|tp-link|renz|elcon|tcl|smart-technology|idealpro|djack|jiepak|panmic|globalstar|cy|bose|onikuma|plokama|cat|sony|jbl|comfast|nc-link|baseus|xiaomi|borofone|ango-power|ldnio|zonify|discover|umiio|baellerry|humerpaul|winning-star|refrigerateurs|congelateurs|climatiseurs|machines-a-laver|cuisinieres|micro-ondes|ventilateurs|televiseurs|telephones|chargeurs|woofers|barres-de-son|casques|micros|supports-tv|rallonges|groupes-electrogenes|regulateurs|wifi|souris-claviers|sacs-a-dos|portefeuilles|pese-bagages|halteres|balances|rangement|tablettes)",
                          "destination":  "/produits"
                      }
                  ],
