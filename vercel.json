@@ -3,6 +3,11 @@
     "trailingSlash":  false,
     "redirects":  [
                       {
+                          "source":  "/voiture-electrique-enfants",
+                          "destination":  "/jouets",
+                          "permanent":  true
+                      },
+                      {
                           "source":  "/produit-:nom",
                           "destination":  "/:nom",
                           "permanent":  true
