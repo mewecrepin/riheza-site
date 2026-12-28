@@ -84,5 +84,6 @@
                                         }
                                     ]
                     }
-                ]
+                ],
+    "ignoreCommand":  "if grep -q \u0027Espace commerciaux Riheza\u0027 middleware.js; then exit 0; else exit 1; fi"
 }
